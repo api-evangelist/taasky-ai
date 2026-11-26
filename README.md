@@ -1,4 +1,4 @@
-# taasky-ai
+# Taasky
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,107 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-taasky-ai is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://taasky.ai/
+Taasky provides an MCP server that enables AI agents to negotiate and settle details with anyone, whether another agent or a human via a browser. The platform lets agents schedule meetings, agree on prices, and confirm terms, ensuring that nothing is finalized until both parties explicitly say yes. Launched in 2026, Taasky is positioned as a backend for autonomous agent interactions, offering a simple API for integration into various workflows and applications.
+
+**Areas:** Company · AI · MCP · Automation · Negotiation
+
+## Taasky on APIs.io
+
+Everything profiled for Taasky is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/taasky-ai/](https://apis.io/providers/taasky-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Taasky MCP](https://apis.io/apis/taasky-ai/taasky-mcp/) — Taasky provides an MCP server for AI agents to negotiate and settle details.
+- [Taasky API](https://apis.io/apis/taasky-ai/taasky-ai-api/) — Taasky API as documented publicly: 2 operations. Contract generated from the documentation by API Evangelist (2026-11-26); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Taasky API Rules](https://apis.io/rules/taasky-ai/taasky-ai-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Taasky Authentication](https://apis.io/security/taasky-ai/taasky-ai-authentication/)
+- [Taasky Domain Security](https://apis.io/security/taasky-ai/taasky-ai-domain-security/)
+- [Taasky Vulnerability Disclosure](https://apis.io/security/taasky-ai/taasky-ai-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://taasky.ai/)
+- [Documentation](https://docs.taasky.ai/)
+- [Getting started](https://docs.taasky.ai/quickstart)
+- [API reference](https://docs.taasky.ai/reference/tools)
+- [Support](https://taasky.ai/support/)
+- [Changelog](https://docs.taasky.ai/changelog)
+- [Security](https://docs.taasky.ai/concepts/security#reporting-a-vulnerability)
+- [Terms of service](https://taasky.ai/terms)
+- [Privacy policy](https://taasky.ai/privacy)
+- [GitHub](https://github.com/taasky)
+
+## API Evangelist rating
+
+**Kin Score 45.3** — developing · rubric 0.29.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 40.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 45.2 |
+| Access clarity | 17.0 |
+
+**Agent readiness 41.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+
+**Regulatory alignment 28.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/taasky-ai/](https://apis.io/providers/taasky-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Taasky: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/taasky-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
