@@ -64,18 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Taasky provides an MCP server that enables AI agents to negotiate and settle details with anyone, whether another agent or a human via a browser. The platform lets agents schedule meetings, agree on prices, and confirm terms, ensuring that nothing is finalized until both parties explicitly say yes. Launched in 2026, Taasky is positioned as a backend for autonomous agent interactions, offering a simple API for integration into various workflows and applications.
+Taasky provides an MCP (Multi-Channel Protocol) server that enables AI agents to negotiate and settle details with any counterpart, whether another agent or a human via a browser. The platform facilitates scheduling, price agreement, and term confirmation, ensuring that nothing is finalized until both parties explicitly say yes. Launched in 2026, Taasky aims to streamline agent-to-agent interactions across a wide range of use‑cases, from booking services to coordinating personal tasks, while maintaining clear, auditable agreements.
 
-**Areas:** Company · AI · MCP · Automation · Negotiation
+**Areas:** AI · MCP · Scheduling · Negotiation · Automation
 
 ## Taasky on APIs.io
 
 Everything profiled for Taasky is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/taasky-ai/](https://apis.io/providers/taasky-ai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (1)
 
-- [Taasky MCP](https://apis.io/apis/taasky-ai/taasky-mcp/) — Taasky provides an MCP server for AI agents to negotiate and settle details.
-- [Taasky API](https://apis.io/apis/taasky-ai/taasky-ai-api/) — Taasky API as documented publicly: 2 operations. Contract generated from the documentation by API Evangelist (2026-11-26); not the provider's own document.
+- [Taasky API](https://apis.io/apis/taasky-ai/taasky-ai-api/) — Taasky API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-26); not the provider's own document.
 
 ### Published properties
 
@@ -106,24 +105,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Support](https://taasky.ai/support/)
 - [Changelog](https://docs.taasky.ai/changelog)
 - [Security](https://docs.taasky.ai/concepts/security#reporting-a-vulnerability)
-- [Terms of service](https://taasky.ai/terms)
-- [Privacy policy](https://taasky.ai/privacy)
+- [Terms of service](https://taasky.ai/terms/)
+- [Privacy policy](https://taasky.ai/privacy/)
 - [GitHub](https://github.com/taasky)
 
 ## API Evangelist rating
 
-**Kin Score 45.3** — developing · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 45.2** — developing · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 75.0 |
-| Contract quality | 40.7 |
+| Discoverability | 76.8 |
+| Contract quality | 39.8 |
 | Contract governance | 79.1 |
 | Operational transparency | 28.6 |
 | Developer ergonomics | 45.2 |
 | Access clarity | 17.0 |
 
-**Agent readiness 41.7** — agent-ready (gated down from agent-native)
+**Agent readiness 41.1** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -139,7 +138,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | yes |
-| Consent Identity | signal |
+| Consent Identity | — |
 | Agent Card | conformant |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
@@ -149,9 +148,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | yes |
 
 **Regulatory alignment 28.2** — Horizontal (data, software, accessibility, platform)
 
